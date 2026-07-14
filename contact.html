@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Website" content="Anime Website">
+    <title>Anime Website</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="main.css" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="home.html#about">Anime</a></li>
+                <li><a href="characters.html">Characters</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <img src="img/Contact.jpeg" alt="Contact Us" title="Contact Us" width="300" height="300">
+            <figcaption>Get in touch with us!</figcaption>
+        </figure>
+    </header>
+    <main>
+        <section id="contact">
+            <h2> Our Contact Form</h2>
+            <form action="https://httpbin.org/get" method="get">
+                <fieldset>
+                    <legend>Send Us A Message</legend>
+                    <p>
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" placeholder="Your Name" required>
+                    </p>
+                    
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    </p>
+
+                    <p>
+                        <label for="message">Send Us A Message</label>
+                        <br>
+                        <textarea name="message" id="message" rows="10" cols="30" placeholder="Your Message" required></textarea>
+                    </p>
+                </fieldset>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+        <section>
+            <h2>Our Location</h2>
+            <address>
+                123 Anime Street<br>
+                Tokyo, Japan<br>
+                100-0001
+                <br>
+                <br>
+                Phone: <a href="tel:+20312345678">+20 3-1234-5678</a>
+            </address>
+        </section>
+        <p>
+        <a href="#">Back to Top</a>
+        </p>
+    </main>
+    <hr>
+    
+    <footer>
+        <p>&copy; 2026 Anime Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
